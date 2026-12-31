@@ -10,12 +10,13 @@
 <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Fredoka:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
+
 :root {
-  --pink: #FFE58A;
-  --pink-dark: #D9A928;
-  --pink-light: #FFFBE8;
-  --text: #79602D;
-  --border: #F4D56B;
+  --pink: #FFB6D5;
+  --pink-dark: #E75498;
+  --pink-light: #FFF0F6;
+  --text: #87415F;
+  --border: #F5A8CA;
 }
 
 * { box-sizing: border-box; }
@@ -25,7 +26,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0;
   min-height: 100vh;
-  background: #FFF0B8;
+  background: #FFE5F0;
   font-family: 'Fredoka', sans-serif;
   color: var(--text);
   overflow-x: hidden;
@@ -38,7 +39,7 @@ body {
   align-items: center;
   padding: 20px;
   background:
-    linear-gradient(rgba(255,250,220,.72),rgba(255,250,220,.72)),
+    linear-gradient(rgba(255,225,239,.72),rgba(255,225,239,.72)),
     url("background.png");
   background-size: cover;
   background-position: center;
@@ -81,12 +82,12 @@ body {
 }
 
 #page1 {
-  background: rgba(255,251,232,.96);
+  background: rgba(255,240,247,.96);
   border: 3px solid var(--border);
   border-radius: 28px;
   height: 500px;
   min-height: 500px;
-  box-shadow: 0 15px 45px rgba(180,140,30,.15);
+  box-shadow: 0 15px 45px rgba(220,90,150,.18);
 }
 
 #page2,#page3,#page4,#page5,#page6,#page7,#page8 {
@@ -113,7 +114,7 @@ body {
 
 .bg span {
   position: absolute;
-  color: #E9C84E;
+  color: #F078AD;
   font-size: 24px;
   animation: float 5s ease-in-out infinite;
 }
@@ -145,6 +146,7 @@ h2 {
   font-size:22px;
   line-height:1.25;
   margin-bottom:10px;
+  color:#D94B91;
 }
 
 p {
@@ -163,7 +165,7 @@ p {
   object-fit:cover;
   border-radius:18px;
   border:4px solid white;
-  box-shadow:0 8px 20px rgba(190,150,50,.12);
+  box-shadow:0 8px 20px rgba(220,90,150,.12);
   margin-bottom:10px;
 }
 
@@ -178,27 +180,31 @@ p {
 /* BUTTON */
 
 .btn {
-  background:#FFE58A;
-  color:#85651D;
-  border:2px solid #F0CF55;
+  background:#FFB6D5;
+  color:#A93670;
+  border:2px solid #F08DBA;
   border-radius:30px;
   padding:10px 20px;
   font-family:'Fredoka',sans-serif;
   font-size:15px;
   font-weight:600;
-  box-shadow:0 5px 12px rgba(180,140,30,.12);
+  box-shadow:0 5px 12px rgba(220,90,150,.15);
   transition:.2s;
   margin:4px;
   cursor:pointer;
 }
 
-.btn:hover { transform:translateY(-2px); background:#FFDA63; }
+.btn:hover {
+  transform:translateY(-2px);
+  background:#FF91C1;
+}
+
 .btn:active { transform:scale(.96); }
 
 .btn.white {
-  background:#FFFDF4;
-  border-color:#F4DFA0;
-  color:#85651D;
+  background:#FFF7FA;
+  border-color:#F5C3D9;
+  color:#B94E7E;
 }
 
 /* PASSWORD */
@@ -220,7 +226,7 @@ p {
 .pass-display {
   font-size:19px;
   letter-spacing:4px;
-  color:#D9A928;
+  color:#E75498;
   height:25px;
   margin:4px 0 12px;
 }
@@ -236,23 +242,23 @@ p {
 .key {
   height:43px;
   border-radius:13px;
-  background:#FFFDF4;
-  border:2px solid #F4DFA0;
-  color:#927125;
+  background:#FFF7FA;
+  border:2px solid #F5C3D9;
+  color:#C34C83;
   font-family:'Fredoka',sans-serif;
   font-size:18px;
-  box-shadow:0 4px 8px rgba(180,140,30,.05);
+  box-shadow:0 4px 8px rgba(220,90,150,.08);
   transition:.15s;
   cursor:pointer;
 }
 
-.key:hover { background:#FFF2BD; }
-.key:active { transform:scale(.94); background:#FFE58A; }
+.key:hover { background:#FFE0ED; }
+.key:active { transform:scale(.94); background:#FFB6D5; }
 
 .hint {
   margin-top:12px;
   font-size:13px;
-  color:#B99535;
+  color:#D66A9D;
 }
 
 /* OPTIONS */
@@ -270,12 +276,12 @@ p {
 /* MESSAGE */
 
 .message-box {
-  background:rgba(255,253,240,.88);
-  border:2px solid #F4DFA0;
+  background:rgba(255,247,250,.92);
+  border:2px solid #F5C3D9;
   border-radius:22px;
   padding:18px 16px;
   text-align:left;
-  box-shadow:0 8px 20px rgba(180,140,30,.08);
+  box-shadow:0 8px 20px rgba(220,90,150,.10);
   margin-top:12px;
   max-height:310px;
   overflow-y:auto;
@@ -299,7 +305,7 @@ p {
   pointer-events:none;
   z-index:999;
   animation:loveFloat 5s ease-in forwards;
-  filter:drop-shadow(0 3px 5px rgba(210,165,40,.15));
+  filter:drop-shadow(0 3px 5px rgba(220,90,150,.15));
 }
 
 @keyframes loveFloat {
@@ -320,11 +326,11 @@ p {
   height:55px;
   border:none;
   border-radius:50%;
-  background:#E8BE43;
+  background:#E75498;
   color:white;
   font-size:23px;
   z-index:999;
-  box-shadow:0 5px 20px rgba(180,140,30,.25);
+  box-shadow:0 5px 20px rgba(220,90,150,.25);
   display:none;
   cursor:pointer;
 }
@@ -370,6 +376,7 @@ p {
   background:transparent !important;
   padding:0 !important;
 }
+
 </style>
 </head>
 
@@ -424,7 +431,7 @@ p {
 <section class="page" id="page2">
 <div class="content">
   <img src="icon1.webp" class="character" alt="Karakter lucu">
-  <h1 style="color:#333;">WAAAAA!!<br>berhasil dibukaaa 😭🤍</h1>
+  <h1 style="color:#E75498;">WAAAAA!!<br>berhasil dibukaaa 😭🤍</h1>
   <p>ternyata kamu masih inget passwordnya hihiii.</p>
   <button class="btn" onclick="nextPage(3); startMusic();">
     tap disinii sayang ♡
@@ -619,6 +626,7 @@ onclick="toggleMusic()"
 aria-label="Putar atau hentikan musik">♪</button>
 
 <script>
+
 let currentPage = 1;
 let password = "";
 let checkingPassword = false;
@@ -727,7 +735,7 @@ function tease() {
 /* LOVE BERTERBANGAN */
 
 function createHearts(amount = 12) {
-  const hearts = ["💛","💛","♡","♥︎","✦","🎆","✨"];
+  const hearts = ["💗","💖","♡","♥︎","💕","🎆","✨"];
 
   for (let i = 0; i < amount; i++) {
     setTimeout(() => {
